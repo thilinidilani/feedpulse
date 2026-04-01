@@ -11,7 +11,13 @@
   "dependencies": {
     "next": "16.2.2",
     "react": "19.2.4",
-    "react-dom": "19.2.4"
+    "react-dom": "19.2.4",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "axios": "^1.6.0",
+    "react-hook-form": "^7.45.0",
+    "lucide-react": "^0.460.0",
+    "react-hot-toast": "^2.4.1"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
